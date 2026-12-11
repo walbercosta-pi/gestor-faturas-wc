@@ -1,0 +1,6 @@
+streamlit
+pandas
+pdfplumber
+pytesseract
+pdf2image
+Pillow
